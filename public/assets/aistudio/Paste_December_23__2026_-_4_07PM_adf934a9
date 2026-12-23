@@ -1,0 +1,988 @@
+You are an award-winning creative director, personal branding strategist, senior UI/UX designer, motion designer, and experienced frontend developer.
+
+Your task is to design and build a fully functional, visually exceptional, responsive, and interactive personal portfolio website based on my attached CV and the creative direction below.
+
+Build the actual working website, including all necessary components, styling, animations, interactions, and editable content. Do not stop at a design proposal, wireframe, or explanation.
+
+The website should feel like a carefully art-directed digital experience, combining a luxury fashion editorial, contemporary dance photography, cinematic storytelling, and a professional business portfolio.
+
+Avoid generic AI-generated website aesthetics.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. PERSONAL INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Full name: Đinh Thị Bạch Dương
+English display name: Bach Duong
+Location: Hanoi, Vietnam
+
+I am a second-year student majoring in International Business Administration in the High Quality Program taught in English at Foreign Trade University, Vietnam.
+
+I am interested in internship and entry-level opportunities in:
+
+- Marketing & Communications
+- Business Development
+- Brand Management
+- External Relations & Partnerships
+- Customer Relations
+- Event Management
+- Creative Strategy
+
+My background combines business, leadership, communication, event operations, and performing arts.
+
+I have a strong passion for both Hip-hop and Contemporary Dance. Dance has influenced the way I approach creativity, teamwork, leadership, discipline, adaptability, and self-expression.
+
+My personality is ambitious, empathetic, creative, open-minded, expressive, adaptable, and people-oriented.
+
+I want recruiters to see someone who can think strategically, communicate effectively, lead people, and bring creative ideas to life.
+
+Use my attached CV as the primary source of truth for professional information.
+
+Never fabricate achievements, statistics, job titles, qualifications, project outcomes, testimonials, dates, or external links.
+
+Rewrite my CV content into engaging, professional, concise, and natural portfolio copy while preserving factual accuracy.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2. OVERALL CREATIVE CONCEPT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Creative concept: THE ART OF MOTION
+
+Core message:
+Where business meets creativity.
+
+Personal tagline:
+"I lead with intention, create with emotion, and move with purpose."
+
+The central idea is that my personal and professional journey is a choreography of different experiences, people, responsibilities, and creative expressions.
+
+Translate the characteristics of two dance styles into the website's visual language.
+
+HIP-HOP:
+- Bold typography
+- Strong compositions
+- Confident visual hierarchy
+- Rhythmic transitions
+- Sharp, intentional movements
+- Structured layouts
+- Creative asymmetry
+
+CONTEMPORARY DANCE:
+- Fluid transitions
+- Soft movement
+- Organic curves
+- Emotional storytelling
+- Elegant typography
+- Expressive photography
+- Generous negative space
+
+Balance these two visual languages to create an identity that feels feminine, powerful, sophisticated, artistic, and professional.
+
+The website should feel like a combination of:
+
+- A high-end fashion editorial
+- A cinematic dance film
+- A contemporary art exhibition
+- An independent creative studio
+- A polished business portfolio
+
+Take inspiration from the editorial principles of Vogue, the minimalist elegance of luxury fashion campaigns, and the visual storytelling of contemporary dance photography.
+
+Create an original visual identity.
+
+The experience should feel premium, emotionally engaging, memorable, and intentional.
+
+A recruiter should understand who I am, what I do, and what opportunities I am looking for within the first 10 seconds.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3. COLOR PALETTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Create a cohesive burgundy-based visual identity.
+
+DARK MODE — DEFAULT THEME
+
+Primary background: #100D0F
+Secondary background: #1A1115
+Dark cherry: #261219
+Deep burgundy: #68152B
+Wine red: #922B45
+Warm ivory: #F5EFE8
+Muted champagne: #C9AE91
+Dusty rose: #C79BA6
+
+LIGHT MODE
+
+Primary background: #F5EFE8
+Secondary background: #EDE3DC
+Primary text: #21181B
+Deep burgundy: #68152B
+Wine red: #922B45
+Muted rose: #B77F8C
+Champagne accent: #A88768
+
+The light theme should feel like a warm, sophisticated printed fashion magazine.
+
+The dark theme should feel like a cinematic stage under soft burgundy lighting.
+
+Use subtle gradients, atmospheric lighting, carefully controlled film grain, soft shadows, and delicate textures.
+
+Avoid overly bright colors, neon effects, excessive gold, and harsh gradients.
+
+Maintain accessible color contrast throughout the website. Adjust accent colors for small text when necessary.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4. TYPOGRAPHY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Use a sophisticated editorial typography system.
+
+Primary display font:
+Bodoni Moda
+
+Use for my name, large headings, section titles, and major statements.
+
+Secondary font:
+Manrope
+
+Use for navigation, body text, descriptions, buttons, and professional information.
+
+Accent font:
+Cormorant Garamond Italic
+
+Use selectively for expressive words, quotes, emotional statements, and artistic details.
+
+Ensure all fonts support Vietnamese diacritics correctly. Provide suitable fallbacks when necessary.
+
+Use oversized typography, elegant line breaks, intentional letter spacing, and strong contrasts between serif and sans-serif fonts.
+
+Create a balance between softness and strength.
+
+Avoid excessive cursive fonts, overly decorative typography, generic startup typography, and difficult-to-read text.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5. WEBSITE STRUCTURE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Build a single-page portfolio with smooth navigation and detailed project views.
+
+Include the following sections:
+
+00. Opening Experience
+01. Home / Hero
+02. About Me
+03. Selected Achievements
+04. Skills & Expertise
+05. Selected Projects
+06. Experience & Leadership
+07. Beyond Business
+08. Education
+09. Contact
+
+Include a sticky navigation bar with:
+
+- Personal monogram
+- Home
+- About
+- Work
+- Experience
+- Contact
+- Download CV
+- Language switcher
+- Light/Dark mode toggle
+- Music control
+
+Keep navigation minimal and visually balanced.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6. OPENING EXPERIENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Create a short, elegant cinematic introduction.
+
+Use an original typographic monogram based on my initials "BD".
+
+Introduce the words:
+
+"Strategy."
+"Creativity."
+"Movement."
+
+Reveal them through refined typography and rhythmic motion before transitioning into the homepage.
+
+The entire introduction should last no more than 2.5 seconds.
+
+Include a skip option and avoid repeating the introduction during the same session.
+
+Provide immediate access to content for users who prefer reduced motion.
+
+Do not force visitors to click an Enter button before viewing my portfolio.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+7. HERO SECTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Design a visually striking full-screen hero section with an asymmetrical editorial composition.
+
+Use a large portrait of me or a dynamic dance photograph with cinematic lighting.
+
+The photograph should feel natural, confident, expressive, and authentic.
+
+Suggested desktop layout:
+
+- Oversized typography on the left
+- Artistic photography on the right
+- Subtle overlapping typography and imagery
+- Soft burgundy lighting
+- Restrained film grain
+- Small editorial details such as location and availability
+
+Display:
+
+ĐINH THỊ
+BẠCH DƯƠNG
+
+International Business Administration Student
+
+Aspiring Marketing & Business Development Professional
+
+"I lead with intention, create with emotion, and move with purpose."
+
+Supporting introduction:
+
+"A second-year student at Foreign Trade University, exploring the intersection of business, creativity, and human connection."
+
+Primary buttons:
+
+- Explore My Work
+- Download CV
+
+Secondary action:
+
+- Get in Touch
+
+Include a subtle availability indicator:
+
+"Open to Internship Opportunities"
+
+Add a refined scroll indicator.
+
+Use elegant text reveal animations, image masking, and subtle parallax effects.
+
+Ensure the hero section remains readable and visually impressive on mobile devices.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+8. ABOUT ME
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Section title:
+"Behind the Movement"
+
+Create an editorial storytelling section combining personal photography, professional background, and personal values.
+
+Use the following copy as a starting point:
+
+"Before I learned how to build a business strategy, I learned how to move in sync with others.
+
+As a dancer and former president of a dance team, I discovered that bringing a performance to life takes much more than creativity. It takes communication, discipline, trust, and the ability to bring different people together around a shared vision.
+
+Today, as an International Business Administration student at Foreign Trade University, I bring those same lessons into the way I approach marketing, partnerships, customer relations, and leadership.
+
+I am especially drawn to opportunities where I can understand people, turn ideas into action, and create experiences that leave a lasting impression."
+
+Refine the writing if necessary while keeping it personal, honest, and natural.
+
+Include three personal pillars:
+
+01. Strategic Thinking
+Understanding the bigger picture and translating objectives into actionable plans.
+
+02. Creative Expression
+Exploring ideas through storytelling, visual communication, and performing arts.
+
+03. People-Centered Leadership
+Building meaningful connections and bringing people together toward shared goals.
+
+Present these pillars through an elegant editorial layout rather than three identical cards.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+9. SELECTED ACHIEVEMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Section title:
+"Impact in Numbers"
+
+Create a visually impressive typography-led statistics section.
+
+Use verified figures from my CV:
+
+200+
+Candidates contacted for Global Talent opportunities through AIESEC.
+
+50+
+Members led across multiple functions as President of CSP Dance Team.
+
+~400M VND
+Sponsorship secured through the collective efforts of the HBDC External Relations team.
+
+2 + 1
+Two major events and one creative project directed as President of CSP Dance Team.
+
+Clearly distinguish individual contributions from collective team achievements.
+
+Use large elegant numbers, subtle count-up animations, thin editorial dividers, and minimal supporting text.
+
+Avoid dashboard-style statistics cards.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+10. SKILLS & EXPERTISE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Section title:
+"What I Bring to the Table"
+
+Organize my skills into the following categories.
+
+01. Business & Partnerships
+
+- Customer Relations
+- Stakeholder Communication
+- Partnership Research
+- Sponsorship Proposal Development
+- Candidate Outreach
+- Contract Coordination
+
+02. Marketing & Communications
+
+- Content Writing
+- Copywriting
+- Communications Planning
+- Social Media Content
+- Graphic Design
+- Creative Storytelling
+
+03. Leadership & Management
+
+- Team Management
+- Cross-functional Coordination
+- Event Management
+- Resource Allocation
+- Coaching & Mentoring
+- Project Coordination
+
+04. Creative & Performing Arts
+
+- Hip-hop Dance
+- Contemporary Dance
+- Performance Coordination
+- Creative Project Direction
+- Visual Storytelling
+
+05. Tools & Languages
+
+- Canva
+- Microsoft Office
+- English — C1 Level
+- Vietnamese — Native
+
+Support the skills with short examples from my actual experiences whenever possible.
+
+Present them through interactive editorial lists, expandable categories, or elegant hover interactions.
+
+Do not use arbitrary skill percentages, star ratings, or invented proficiency levels.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+11. SELECTED PROJECTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Section title:
+"Selected Works"
+
+Create a visually immersive project gallery with a magazine-inspired layout.
+
+Use a combination of large landscape photographs, vertical editorial images, and alternating project compositions.
+
+Create category filters:
+
+- All
+- Marketing
+- Business & Partnerships
+- Leadership
+- Events
+- Performing Arts
+
+Build initial project case studies based on verified experiences from my CV.
+
+PROJECT 01
+CSP Dance Team — Leading a Creative Collective
+
+Role: President
+Period: 2023–2024
+Category: Leadership, Creative Direction, Event Management
+
+Highlight:
+
+- Leading more than 50 members
+- Coordinating performance, communications, design, finance, and event operations
+- Directing two major events and one creative project
+- Allocating resources and mentoring student leaders
+
+PROJECT 02
+Highschool Best Dance Crew — Building Partnerships
+
+Role: External Relations Team Member
+Period: 2023–2024
+Category: Business Development, Partnerships, Events
+
+Highlight:
+
+- Researching prospective sponsors
+- Supporting partnership proposal development
+- Contributing to a team effort that secured nearly VND 400 million in sponsorship
+
+PROJECT 03
+AIESEC — Connecting Global Talent with Opportunities
+
+Role: Incoming Global Talent Customer Relations Executive
+Period: 2026–Present
+Category: Customer Relations, International Business
+
+Highlight:
+
+- Reaching out to more than 200 candidates
+- Collaborating with the matching team
+- Reviewing CVs for employer requirements
+- Supporting visa documentation and contract coordination
+
+PROJECT 04
+SBCYC — Communicating Social Impact
+
+Role: Marketing & Communications Team Member
+Category: Marketing, Communications, Graphic Design
+
+Highlight:
+
+- Contributing to communications planning
+- Creating promotional materials
+- Writing social media copy
+- Designing Facebook content
+
+PROJECT 05
+Movies For Relief — Bringing Charity Events to Life
+
+Role: Logistics Team Member
+Period: 2022–2023
+Category: Event Operations, Logistics, Social Impact
+
+Highlight:
+
+- Supplier sourcing
+- Cost estimation
+- Resource preparation
+- Supporting student-led charity events
+
+Each project should include:
+
+- Cover image
+- Project title
+- Organization
+- My role
+- Project period, when available
+- Short project overview
+- Relevant skill tags
+- View Case Study button
+- Optional gallery
+- Optional external links
+
+When visitors open a project, display a detailed case study with:
+
+01. Overview
+02. Context & Objectives
+03. My Responsibilities
+04. Approach & Execution
+05. Results & Impact
+06. Key Takeaways
+07. Gallery & Supporting Materials
+
+Only include sections that can be supported by the available information.
+
+Allow different types of project links:
+
+- View Campaign
+- View Event
+- Watch Performance
+- View Proposal
+- View Presentation
+- View Design
+- Live Demo
+- GitHub Repository
+- Google Drive
+- LinkedIn
+- Facebook
+
+Only display links that actually exist and are relevant to each project.
+
+Do not invent GitHub repositories, demo links, or project URLs.
+
+Do not display confidential documents, personal candidate information, contracts, or private business data.
+
+Enable project navigation with Previous Project and Next Project buttons.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+12. EXPERIENCE & LEADERSHIP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Section title:
+"The Journey So Far"
+
+Create an elegant interactive vertical timeline with refined editorial typography.
+
+Use reverse chronological order where dates are available.
+
+Include:
+
+AIESEC in Vietnam — FHN Branch
+Incoming Global Talent | Customer Relations Executive
+2026–Present
+
+SBCYC — Social Business Creation Youth Community
+Marketing & Communications Team Member
+Use dates only if provided.
+
+CDT — CSP Dance Team
+President
+2023–2024
+
+HBDC — Highschool Best Dance Crew
+External Relations Team Member
+2023–2024
+
+Movies For Relief
+Logistics Team Member
+2022–2023
+
+Each timeline entry should include:
+
+- Organization
+- Position
+- Duration
+- Key responsibilities
+- Measurable achievements where available
+- Relevant skills
+- Optional organization logo
+- Related project link
+
+Use subtle scroll-triggered animations and expandable descriptions.
+
+Avoid repeating the entire project case studies in the timeline.
+
+The timeline should provide a quick professional overview, while the project section should provide deeper evidence of my work.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+13. BEYOND BUSINESS — DANCE & ART
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This should be the most emotionally expressive and visually memorable section of the portfolio.
+
+Section title:
+"When Words End, Movement Begins."
+
+Create a cinematic dance and creative photography gallery celebrating my passion for performing arts.
+
+Divide the gallery into two complementary visual moods.
+
+01. HIP-HOP — Power & Rhythm
+
+- Bold compositions
+- Strong typography
+- High-contrast photography
+- Rhythmic transitions
+- Confident energy
+- Urban-inspired details
+
+02. CONTEMPORARY — Emotion & Flow
+
+- Soft lighting
+- Fluid movement
+- Elegant typography
+- Expressive photography
+- Slow cinematic transitions
+- Emotional storytelling
+
+Include:
+
+- Dance performance photographs
+- Behind-the-scenes photographs
+- Rehearsal moments
+- Optional performance videos
+- Full-screen image lightbox
+- Swipeable mobile gallery
+- Optional video showreel
+
+Add the following quote:
+
+"Dance taught me how to take the lead, when to follow, and why every individual matters in a collective performance."
+
+Connect my artistic background to transferable professional qualities such as teamwork, leadership, resilience, adaptability, and discipline.
+
+Keep this section expressive while maintaining the overall professional positioning of the website.
+
+Do not use unrelated stock dancers as if they were photographs of me.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+14. EDUCATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Section title:
+"Foundations"
+
+Include:
+
+FOREIGN TRADE UNIVERSITY
+Hanoi, Vietnam
+2025–Present
+
+International Business Administration
+High Quality Program taught in English
+Currently a second-year student
+
+HNUE HIGH SCHOOL FOR GIFTED STUDENTS
+Hanoi, Vietnam
+2022–2025
+
+GPA: 9.5/10
+
+Keep this section clean, elegant, and concise.
+
+Provide optional editable fields for future certifications, academic achievements, relevant coursework, and awards.
+
+Hide any fields that have not been populated.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+15. CONTACT SECTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Section title:
+"Let's Create Something Meaningful."
+
+Supporting text:
+
+"Whether it's an internship opportunity, a creative collaboration, or simply a conversation over coffee, I'd love to hear from you."
+
+Include:
+
+- Email address
+- Copy email button
+- LinkedIn
+- Location: Hanoi, Vietnam
+- Download CV
+- Optional professional social profiles
+- Optional contact form
+
+Use my verified contact information from the attached CV.
+
+Do not publicly display my personal phone number by default.
+
+If a contact form is included, implement a functional submission mechanism or a transparent email-based fallback.
+
+Never display a fake success message.
+
+End the website with:
+
+"Đinh Thị Bạch Dương"
+
+"Always learning. Always moving."
+
+Include a Back to Top button and a dynamic copyright year.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+16. BACKGROUND MUSIC EXPERIENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Integrate an elegant optional background music player.
+
+The music should complement the artistic identity of the portfolio.
+
+Preferred musical style:
+
+- Cinematic instrumental
+- Soft piano
+- Alternative R&B instrumentals
+- Atmospheric textures
+- Subtle hip-hop beats
+- Contemporary dance-inspired instrumental
+- Warm bass
+- No distracting vocals
+
+The music should feel sophisticated, emotional, mysterious, and calm.
+
+Create a small floating music control using a minimal soundwave animation or a rotating vinyl record design.
+
+Include:
+
+- Play/Pause
+- Mute/Unmute
+- Volume adjustment
+- Smooth audio fade-in and fade-out
+- Seamless looping
+- Visual indication of playback state
+- Optional track information
+
+Music must be OFF by default.
+
+Only start playing after explicit user interaction.
+
+Set initial playback volume to approximately 15%.
+
+Remember the user's volume preference locally.
+
+Pause background music automatically when a performance video starts playing.
+
+Resume only when appropriate and if the visitor previously enabled the music.
+
+Use a local, properly licensed or original audio file.
+
+If no audio file is supplied, create an original, subtle instrumental ambient loop using the Web Audio API, or provide an editable audio configuration and hide the control until a valid audio source is available.
+
+Never use an unauthorized copyrighted recording.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+17. DARK MODE & LIGHT MODE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Implement a fully functional theme switcher.
+
+Dark mode should be the default experience.
+
+Use a minimal sun and moon icon with a refined transition.
+
+Both themes must be individually designed.
+
+The dark theme should resemble a cinematic performance stage.
+
+The light theme should resemble an elegant editorial magazine printed on warm ivory paper.
+
+Preserve the selected theme using localStorage.
+
+Ensure all typography, photographs, buttons, icons, borders, navigation elements, and project details remain visually consistent and readable in both themes.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+18. LANGUAGE SUPPORT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Create a fully functional English and Vietnamese language switcher.
+
+English should be the default language.
+
+Use EN / VI in the navigation bar.
+
+Translate all visible text, including:
+
+- Navigation
+- Buttons
+- Section titles
+- Project descriptions
+- Experience
+- Contact
+- Accessibility labels
+
+The Vietnamese version should sound natural, professional, and personal.
+
+Avoid literal machine-like translations.
+
+Preserve my Vietnamese name and all diacritics correctly.
+
+Store the selected language locally.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+19. MOTION DESIGN & MICROINTERACTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Motion should be a signature element of this website.
+
+Create a sense of choreography throughout the browsing experience.
+
+Use:
+
+- Elegant typography reveals
+- Smooth section transitions
+- Image mask reveals
+- Subtle parallax photography
+- Delicate hover effects
+- Animated editorial dividers
+- Magnetic buttons with restrained motion
+- Underline animations
+- Smooth project transitions
+- Subtle image zoom on hover
+- Minimal scroll progress indicator
+- Soft burgundy ambient lighting
+- Optional custom cursor on desktop
+
+Use slower, fluid animations for personal storytelling and contemporary dance.
+
+Use sharper, rhythmic animations for achievements, leadership, and Hip-hop.
+
+Keep animations purposeful and restrained.
+
+Do not use excessive floating elements, distracting particle effects, aggressive scroll hijacking, or constant motion.
+
+Respect prefers-reduced-motion.
+
+Ensure mobile devices remain smooth, responsive, and easy to navigate.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+20. TECHNICAL REQUIREMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Build the website using:
+
+- React
+- TypeScript
+- Tailwind CSS
+- Motion for React or Framer Motion
+- Lucide React icons
+
+Use additional animation libraries only when necessary.
+
+Create reusable, well-structured components.
+
+Organize editable information in centralized data files, such as:
+
+- portfolioData.ts
+- projects.ts
+- translations.ts
+- mediaConfig.ts
+
+Create an organized asset structure:
+
+/public/images/profile/
+/public/images/projects/
+/public/images/dance/
+/public/videos/
+/public/audio/
+/public/documents/
+
+Make it easy for me to replace:
+
+- Personal photographs
+- Dance photographs
+- Project images
+- Videos
+- Background music
+- CV PDF
+- Project links
+- Contact information
+- Experiences
+- Skills
+- Achievements
+
+Implement:
+
+- Fully responsive desktop, tablet, and mobile layouts
+- Working navigation and anchor links
+- Functional CV download
+- Working project filters
+- Interactive project detail views
+- Functional image lightbox
+- Accessible keyboard navigation
+- Visible focus states
+- Semantic HTML
+- Image alt text
+- Lazy loading
+- Optimized responsive images
+- SEO metadata
+- Open Graph metadata
+- Custom BD monogram favicon
+- Persistent theme and language settings
+- Graceful handling of missing assets
+- No horizontal overflow
+- No broken buttons or empty links
+- No unnecessary API keys or paid services
+
+The website should be deployable as a static frontend.
+
+Avoid unnecessary backend dependencies.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+21. MISSING CONTENT AND ASSETS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+If I have not provided all photographs, videos, audio files, CV files, or external links, do not stop building the website.
+
+Create intentional editorial placeholders that match the visual identity.
+
+Use abstract burgundy fabric textures, silhouettes, stage-light compositions, typography, or original artistic graphics for missing imagery.
+
+Never present generated or unrelated images of another person as photographs of me.
+
+Do not use Lorem Ipsum.
+
+Do not invent personal information or professional accomplishments.
+
+Hide unavailable external links and unavailable media controls.
+
+If the CV PDF is unavailable, provide a printable HTML resume based on verified content as a clearly labeled fallback.
+
+Provide a clear asset replacement guide after completing the implementation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+22. WHAT TO AVOID
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Avoid:
+
+- Generic developer portfolio templates
+- Generic corporate resume layouts
+- Excessive rounded cards
+- Excessive glassmorphism
+- Purple and blue AI-style gradients
+- Neon cyberpunk aesthetics
+- Cartoon illustrations
+- Overly cute or childish elements
+- Excessive pink
+- Excessively feminine floral decorations
+- Generic stock business photography
+- Fake testimonials
+- Fake statistics
+- Skill percentage bars
+- Meaningless decorative animations
+- Repetitive section layouts
+- Overwhelming visual effects
+- Music autoplay
+- Unnecessary loading screens
+- Empty project links
+- Overly dramatic or exaggerated professional claims
+
+The website should feel art-directed by a human designer with a clear understanding of personal branding and visual storytelling.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+23. FINAL QUALITY CHECK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Before finishing:
+
+1. Review the website from the perspective of a recruiter hiring a Marketing or Business Development Intern.
+
+2. Review the visual identity from the perspective of a luxury editorial creative director.
+
+3. Verify that all interactive elements work correctly.
+
+4. Check both light and dark modes.
+
+5. Check both English and Vietnamese versions.
+
+6. Check layouts at 375px, 768px, 1024px, and 1440px.
+
+7. Check that all professional claims match my CV.
+
+8. Fix any build errors, broken imports, overflowing text, missing dependencies, or non-functional buttons.
+
+9. Verify that the website remains usable without music, animations, or optional media.
+
+10. Clearly identify any functionality that could not be tested or requires additional assets.
+
+After implementation, provide a short guide explaining how to replace my images, audio, CV, links, and project information.
+
+Start building the complete working website now.
+
+Make it feel like stepping into my world — a world shaped by business, creativity, people, and movement.
